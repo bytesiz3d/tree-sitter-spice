@@ -1140,11 +1140,11 @@
           "members": [
             {
               "type": "PATTERN",
-              "value": "\\d+\\.?\\d*[eE][+-]?\\d+[TGMKkmunpf]?[vVaAwWmMuUsSnNpPfF]?"
+              "value": "\\d+\\.?\\d*[eE][+-]?\\d+(?:[mM][eE][gG]|[TGMKkmunpf])?[vVaAwWmMuUsSnNpPfF]?"
             },
             {
               "type": "PATTERN",
-              "value": "\\d+\\.?\\d*[TGMKkmunpf][vVaAwWmMuUsSnNpPfF]?"
+              "value": "\\d+\\.?\\d*(?:[mM][eE][gG]|[TGMKkmunpf])[vVaAwWmMuUsSnNpPfF]?"
             },
             {
               "type": "PATTERN",

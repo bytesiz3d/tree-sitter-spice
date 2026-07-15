@@ -291,9 +291,9 @@ module.exports = grammar({
           2,
           choice(
             // Scientific notation, e.g. 1.5e+09, 2.3E-12u
-            /\d+\.?\d*[eE][+-]?\d+[TGMKkmunpf]?[vVaAwWmMuUsSnNpPfF]?/,
-            // Engineering units, e.g. 1k, 100n, 2.2meg
-            /\d+\.?\d*[TGMKkmunpf][vVaAwWmMuUsSnNpPfF]?/,
+            /\d+\.?\d*[eE][+-]?\d+(?:[mM][eE][gG]|[TGMKkmunpf])?[vVaAwWmMuUsSnNpPfF]?/,
+            // Engineering units, e.g. 1k, 100n, 2.2meg, 2.2MEG
+            /\d+\.?\d*(?:[mM][eE][gG]|[TGMKkmunpf])[vVaAwWmMuUsSnNpPfF]?/,
             // Plain numbers
             /\d+\.?\d*/,
           ),

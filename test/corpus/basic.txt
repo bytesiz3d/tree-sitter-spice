@@ -55,6 +55,24 @@ Numbers with units
     (number)))
 
 ==================
+MEG unit suffix
+==================
+
+.param r1=1meg r2=1MEG r3=1.5e+09MEG
+
+---
+
+(source_file
+  (statement
+    head: (dot_command)
+    (identifier)
+    (number)
+    (identifier)
+    (number)
+    (identifier)
+    (number)))
+
+==================
 Strings
 ==================
 
