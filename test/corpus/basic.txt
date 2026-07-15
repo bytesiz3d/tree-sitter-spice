@@ -1,0 +1,113 @@
+==================
+Line comments
+==================
+
+* a full line comment
+// another style of comment
+
+---
+
+(source_file
+  (comment)
+  (comment))
+
+==================
+Subcircuit definition
+==================
+
+.subckt inv in out vdd gnd
+M1 out in vdd vdd pmos w=1u l=90n
+.ends inv
+
+---
+
+(source_file
+  (statement head: (dot_command) (identifier) (identifier) (identifier) (identifier) (identifier))
+  (statement
+    head: (device_instance)
+    (identifier)
+    (identifier)
+    (identifier)
+    (identifier)
+    (identifier)
+    (identifier)
+    (number)
+    (identifier)
+    (number))
+  (statement head: (dot_command) (identifier)))
+
+==================
+Numbers with units
+==================
+
+.param r=1k c=100n f=1.5e+09
+
+---
+
+(source_file
+  (statement
+    head: (dot_command)
+    (identifier)
+    (number)
+    (identifier)
+    (number)
+    (identifier)
+    (number)))
+
+==================
+Strings
+==================
+
+V1 'node1' 0 1.0
+.include "models.lib"
+
+---
+
+(source_file
+  (statement head: (device_instance) (string) (number) (number))
+  (statement head: (dot_command) (string)))
+
+==================
+Line continuation
+==================
+
+.tran 1n 100n
++ uic
+
+---
+
+(source_file
+  (statement head: (dot_command) (number) (number))
+  (statement continuation: (line_continuation) (identifier)))
+
+==================
+Parenthesized groups and operators
+==================
+
+.model DMOD D (IS=1e-14 N=1.0)
+.if (vdd > 1.5)
+.endif
+
+---
+
+(source_file
+  (statement
+    head: (dot_command)
+    (identifier)
+    (identifier)
+    (group_paren (identifier) (number) (identifier) (number)))
+  (statement head: (dot_command) (group_paren (identifier) (comparison_operator) (number)))
+  (statement head: (dot_command)))
+
+==================
+Inline comments
+==================
+
+R1 in out 1k ; a resistor
+R2 in out 1k $ another resistor
+
+---
+
+(source_file
+  (statement head: (device_instance) (identifier) (identifier) (number) (inline_comment))
+  (statement head: (device_instance) (identifier) (identifier) (number) (inline_comment)))

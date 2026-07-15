@@ -1,0 +1,42 @@
+{
+  "grammars": [
+    {
+      "name": "spice",
+      "camelcase": "Spice",
+      "scope": "source.spice",
+      "path": ".",
+      "file-types": [
+        "sp",
+        "spi",
+        "cir",
+        "ckt",
+        "net",
+        "mod",
+        "mdl",
+        "lib",
+        "sub",
+        "scs"
+      ],
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "SPICE/HSPICE/Spectre netlist grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Kilo"
+      }
+    ]
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "node": true,
+    "python": false,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}

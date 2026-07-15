@@ -1,0 +1,10 @@
+node_modules/
+build/
+*.dylib
+*.so
+*.dll
+*.obj
+Cargo.lock
+target/
+zig-out/
+.zig-cache/

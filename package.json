@@ -1,0 +1,53 @@
+{
+  "name": "tree-sitter-spice",
+  "version": "0.1.0",
+  "description": "SPICE/HSPICE/Spectre netlist grammar for tree-sitter",
+  "main": "bindings/node",
+  "keywords": [
+    "parser",
+    "lexer",
+    "spice",
+    "hspice",
+    "spectre",
+    "netlist"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "node-addon-api": "^8.0.0",
+    "node-gyp-build": "^4.8.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.11"
+  },
+  "peerDependencies": {
+    "tree-sitter": "^0.21.1"
+  },
+  "peerDependenciesMeta": {
+    "tree-sitter": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "parse": "tree-sitter parse"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.spice",
+      "file-types": [
+        "sp",
+        "cir",
+        "ckt",
+        "net",
+        "mod",
+        "mdl",
+        "lib",
+        "sub",
+        "scs",
+        "spi"
+      ],
+      "highlights": "queries/highlights.scm"
+    }
+  ]
+}

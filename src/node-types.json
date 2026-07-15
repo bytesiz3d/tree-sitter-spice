@@ -1,0 +1,1697 @@
+[
+  {
+    "type": "analysis_type_keyword",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "comparison_operator",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "dot_command",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "group_brace",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "analysis_type_keyword",
+          "named": true
+        },
+        {
+          "type": "comparison_operator",
+          "named": true
+        },
+        {
+          "type": "group_brace",
+          "named": true
+        },
+        {
+          "type": "group_bracket",
+          "named": true
+        },
+        {
+          "type": "group_paren",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "inline_comment",
+          "named": true
+        },
+        {
+          "type": "logical_operator",
+          "named": true
+        },
+        {
+          "type": "math_function",
+          "named": true
+        },
+        {
+          "type": "measure_keyword",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "source_function",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "sweep_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "group_bracket",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "analysis_type_keyword",
+          "named": true
+        },
+        {
+          "type": "comparison_operator",
+          "named": true
+        },
+        {
+          "type": "group_brace",
+          "named": true
+        },
+        {
+          "type": "group_bracket",
+          "named": true
+        },
+        {
+          "type": "group_paren",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "inline_comment",
+          "named": true
+        },
+        {
+          "type": "logical_operator",
+          "named": true
+        },
+        {
+          "type": "math_function",
+          "named": true
+        },
+        {
+          "type": "measure_keyword",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "source_function",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "sweep_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "group_paren",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "analysis_type_keyword",
+          "named": true
+        },
+        {
+          "type": "comparison_operator",
+          "named": true
+        },
+        {
+          "type": "group_brace",
+          "named": true
+        },
+        {
+          "type": "group_bracket",
+          "named": true
+        },
+        {
+          "type": "group_paren",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "inline_comment",
+          "named": true
+        },
+        {
+          "type": "logical_operator",
+          "named": true
+        },
+        {
+          "type": "math_function",
+          "named": true
+        },
+        {
+          "type": "measure_keyword",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "source_function",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "sweep_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "logical_operator",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "math_function",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "measure_keyword",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "statement",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_function",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "spectre_keyword",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "statement",
+    "named": true,
+    "fields": {
+      "continuation": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "line_continuation",
+            "named": true
+          }
+        ]
+      },
+      "head": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "device_instance",
+            "named": true
+          },
+          {
+            "type": "dot_command",
+            "named": true
+          },
+          {
+            "type": "spectre_keyword",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "analysis_type_keyword",
+          "named": true
+        },
+        {
+          "type": "comparison_operator",
+          "named": true
+        },
+        {
+          "type": "group_brace",
+          "named": true
+        },
+        {
+          "type": "group_bracket",
+          "named": true
+        },
+        {
+          "type": "group_paren",
+          "named": true
+        },
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "inline_comment",
+          "named": true
+        },
+        {
+          "type": "logical_operator",
+          "named": true
+        },
+        {
+          "type": "math_function",
+          "named": true
+        },
+        {
+          "type": "measure_keyword",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "source_function",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "sweep_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "string",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "sweep_keyword",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "\n",
+    "named": false
+  },
+  {
+    "type": "!=",
+    "named": false
+  },
+  {
+    "type": "&",
+    "named": false
+  },
+  {
+    "type": "&&",
+    "named": false
+  },
+  {
+    "type": "(",
+    "named": false
+  },
+  {
+    "type": ")",
+    "named": false
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": ".AC",
+    "named": false
+  },
+  {
+    "type": ".ALTER",
+    "named": false
+  },
+  {
+    "type": ".CONNECT",
+    "named": false
+  },
+  {
+    "type": ".CONTROL",
+    "named": false
+  },
+  {
+    "type": ".DATA",
+    "named": false
+  },
+  {
+    "type": ".DC",
+    "named": false
+  },
+  {
+    "type": ".DISTO",
+    "named": false
+  },
+  {
+    "type": ".ELSE",
+    "named": false
+  },
+  {
+    "type": ".ELSEIF",
+    "named": false
+  },
+  {
+    "type": ".END",
+    "named": false
+  },
+  {
+    "type": ".ENDC",
+    "named": false
+  },
+  {
+    "type": ".ENDDATA",
+    "named": false
+  },
+  {
+    "type": ".ENDIF",
+    "named": false
+  },
+  {
+    "type": ".ENDL",
+    "named": false
+  },
+  {
+    "type": ".ENDS",
+    "named": false
+  },
+  {
+    "type": ".ENDSECTION",
+    "named": false
+  },
+  {
+    "type": ".FOUR",
+    "named": false
+  },
+  {
+    "type": ".FUNC",
+    "named": false
+  },
+  {
+    "type": ".GLOBAL",
+    "named": false
+  },
+  {
+    "type": ".IC",
+    "named": false
+  },
+  {
+    "type": ".IF",
+    "named": false
+  },
+  {
+    "type": ".INC",
+    "named": false
+  },
+  {
+    "type": ".INCLUDE",
+    "named": false
+  },
+  {
+    "type": ".LIB",
+    "named": false
+  },
+  {
+    "type": ".MEAS",
+    "named": false
+  },
+  {
+    "type": ".MEASURE",
+    "named": false
+  },
+  {
+    "type": ".MODEL",
+    "named": false
+  },
+  {
+    "type": ".NODESET",
+    "named": false
+  },
+  {
+    "type": ".NOISE",
+    "named": false
+  },
+  {
+    "type": ".OP",
+    "named": false
+  },
+  {
+    "type": ".OPTION",
+    "named": false
+  },
+  {
+    "type": ".OPTIONS",
+    "named": false
+  },
+  {
+    "type": ".PARAM",
+    "named": false
+  },
+  {
+    "type": ".PLOT",
+    "named": false
+  },
+  {
+    "type": ".PRINT",
+    "named": false
+  },
+  {
+    "type": ".PROBE",
+    "named": false
+  },
+  {
+    "type": ".PROCESS",
+    "named": false
+  },
+  {
+    "type": ".SAVE",
+    "named": false
+  },
+  {
+    "type": ".SECTION",
+    "named": false
+  },
+  {
+    "type": ".STATISTICS",
+    "named": false
+  },
+  {
+    "type": ".STEP",
+    "named": false
+  },
+  {
+    "type": ".SUBCKT",
+    "named": false
+  },
+  {
+    "type": ".TEMP",
+    "named": false
+  },
+  {
+    "type": ".TF",
+    "named": false
+  },
+  {
+    "type": ".TRAN",
+    "named": false
+  },
+  {
+    "type": ".ac",
+    "named": false
+  },
+  {
+    "type": ".alter",
+    "named": false
+  },
+  {
+    "type": ".connect",
+    "named": false
+  },
+  {
+    "type": ".control",
+    "named": false
+  },
+  {
+    "type": ".data",
+    "named": false
+  },
+  {
+    "type": ".dc",
+    "named": false
+  },
+  {
+    "type": ".disto",
+    "named": false
+  },
+  {
+    "type": ".else",
+    "named": false
+  },
+  {
+    "type": ".elseif",
+    "named": false
+  },
+  {
+    "type": ".end",
+    "named": false
+  },
+  {
+    "type": ".endc",
+    "named": false
+  },
+  {
+    "type": ".enddata",
+    "named": false
+  },
+  {
+    "type": ".endif",
+    "named": false
+  },
+  {
+    "type": ".endl",
+    "named": false
+  },
+  {
+    "type": ".ends",
+    "named": false
+  },
+  {
+    "type": ".endsection",
+    "named": false
+  },
+  {
+    "type": ".four",
+    "named": false
+  },
+  {
+    "type": ".func",
+    "named": false
+  },
+  {
+    "type": ".global",
+    "named": false
+  },
+  {
+    "type": ".ic",
+    "named": false
+  },
+  {
+    "type": ".if",
+    "named": false
+  },
+  {
+    "type": ".inc",
+    "named": false
+  },
+  {
+    "type": ".include",
+    "named": false
+  },
+  {
+    "type": ".lib",
+    "named": false
+  },
+  {
+    "type": ".meas",
+    "named": false
+  },
+  {
+    "type": ".measure",
+    "named": false
+  },
+  {
+    "type": ".model",
+    "named": false
+  },
+  {
+    "type": ".nodeset",
+    "named": false
+  },
+  {
+    "type": ".noise",
+    "named": false
+  },
+  {
+    "type": ".op",
+    "named": false
+  },
+  {
+    "type": ".option",
+    "named": false
+  },
+  {
+    "type": ".options",
+    "named": false
+  },
+  {
+    "type": ".param",
+    "named": false
+  },
+  {
+    "type": ".plot",
+    "named": false
+  },
+  {
+    "type": ".print",
+    "named": false
+  },
+  {
+    "type": ".probe",
+    "named": false
+  },
+  {
+    "type": ".process",
+    "named": false
+  },
+  {
+    "type": ".save",
+    "named": false
+  },
+  {
+    "type": ".section",
+    "named": false
+  },
+  {
+    "type": ".statistics",
+    "named": false
+  },
+  {
+    "type": ".step",
+    "named": false
+  },
+  {
+    "type": ".subckt",
+    "named": false
+  },
+  {
+    "type": ".temp",
+    "named": false
+  },
+  {
+    "type": ".tf",
+    "named": false
+  },
+  {
+    "type": ".tran",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "<",
+    "named": false
+  },
+  {
+    "type": "<=",
+    "named": false
+  },
+  {
+    "type": "=",
+    "named": false
+  },
+  {
+    "type": "==",
+    "named": false
+  },
+  {
+    "type": ">",
+    "named": false
+  },
+  {
+    "type": ">=",
+    "named": false
+  },
+  {
+    "type": "ABS",
+    "named": false
+  },
+  {
+    "type": "AC",
+    "named": false
+  },
+  {
+    "type": "ACMATCH",
+    "named": false
+  },
+  {
+    "type": "ACOS",
+    "named": false
+  },
+  {
+    "type": "ALTER",
+    "named": false
+  },
+  {
+    "type": "AM",
+    "named": false
+  },
+  {
+    "type": "ANALYSIS",
+    "named": false
+  },
+  {
+    "type": "ASIN",
+    "named": false
+  },
+  {
+    "type": "ASSERT",
+    "named": false
+  },
+  {
+    "type": "ATAN",
+    "named": false
+  },
+  {
+    "type": "AVG",
+    "named": false
+  },
+  {
+    "type": "BASE",
+    "named": false
+  },
+  {
+    "type": "BIPOLAR",
+    "named": false
+  },
+  {
+    "type": "CAPACITOR",
+    "named": false
+  },
+  {
+    "type": "CCCS",
+    "named": false
+  },
+  {
+    "type": "CCVS",
+    "named": false
+  },
+  {
+    "type": "CONNECT",
+    "named": false
+  },
+  {
+    "type": "CONTROL",
+    "named": false
+  },
+  {
+    "type": "COS",
+    "named": false
+  },
+  {
+    "type": "COSH",
+    "named": false
+  },
+  {
+    "type": "CROSS",
+    "named": false
+  },
+  {
+    "type": "DATA",
+    "named": false
+  },
+  {
+    "type": "DB",
+    "named": false
+  },
+  {
+    "type": "DC",
+    "named": false
+  },
+  {
+    "type": "DCMATCH",
+    "named": false
+  },
+  {
+    "type": "DEC",
+    "named": false
+  },
+  {
+    "type": "DELAY",
+    "named": false
+  },
+  {
+    "type": "DERIVATIVE",
+    "named": false
+  },
+  {
+    "type": "DESIGN",
+    "named": false
+  },
+  {
+    "type": "DIODE",
+    "named": false
+  },
+  {
+    "type": "ELSE",
+    "named": false
+  },
+  {
+    "type": "ELSEIF",
+    "named": false
+  },
+  {
+    "type": "END",
+    "named": false
+  },
+  {
+    "type": "ENDC",
+    "named": false
+  },
+  {
+    "type": "ENDIF",
+    "named": false
+  },
+  {
+    "type": "ENDS",
+    "named": false
+  },
+  {
+    "type": "ENDSECTION",
+    "named": false
+  },
+  {
+    "type": "EXP",
+    "named": false
+  },
+  {
+    "type": "FALL",
+    "named": false
+  },
+  {
+    "type": "FIND",
+    "named": false
+  },
+  {
+    "type": "GLOBAL",
+    "named": false
+  },
+  {
+    "type": "IF",
+    "named": false
+  },
+  {
+    "type": "INCLUDE",
+    "named": false
+  },
+  {
+    "type": "INDUCTOR",
+    "named": false
+  },
+  {
+    "type": "INFO",
+    "named": false
+  },
+  {
+    "type": "INSTANCE",
+    "named": false
+  },
+  {
+    "type": "INT",
+    "named": false
+  },
+  {
+    "type": "ISOURCE",
+    "named": false
+  },
+  {
+    "type": "JFET",
+    "named": false
+  },
+  {
+    "type": "LIB",
+    "named": false
+  },
+  {
+    "type": "LIN",
+    "named": false
+  },
+  {
+    "type": "LOG",
+    "named": false
+  },
+  {
+    "type": "LOG10",
+    "named": false
+  },
+  {
+    "type": "MAX",
+    "named": false
+  },
+  {
+    "type": "MIN",
+    "named": false
+  },
+  {
+    "type": "MODEL",
+    "named": false
+  },
+  {
+    "type": "MOSFET",
+    "named": false
+  },
+  {
+    "type": "NOISE",
+    "named": false
+  },
+  {
+    "type": "OCT",
+    "named": false
+  },
+  {
+    "type": "OPTIONS",
+    "named": false
+  },
+  {
+    "type": "PAC",
+    "named": false
+  },
+  {
+    "type": "PARAM",
+    "named": false
+  },
+  {
+    "type": "PARAMETER",
+    "named": false
+  },
+  {
+    "type": "PARAMETERS",
+    "named": false
+  },
+  {
+    "type": "PLOT",
+    "named": false
+  },
+  {
+    "type": "PNOISE",
+    "named": false
+  },
+  {
+    "type": "POI",
+    "named": false
+  },
+  {
+    "type": "POW",
+    "named": false
+  },
+  {
+    "type": "PP",
+    "named": false
+  },
+  {
+    "type": "PRINT",
+    "named": false
+  },
+  {
+    "type": "PROCESS",
+    "named": false
+  },
+  {
+    "type": "PSS",
+    "named": false
+  },
+  {
+    "type": "PULSE",
+    "named": false
+  },
+  {
+    "type": "PWL",
+    "named": false
+  },
+  {
+    "type": "PWR",
+    "named": false
+  },
+  {
+    "type": "RESISTOR",
+    "named": false
+  },
+  {
+    "type": "RISE",
+    "named": false
+  },
+  {
+    "type": "RMS",
+    "named": false
+  },
+  {
+    "type": "SAVE",
+    "named": false
+  },
+  {
+    "type": "SECTION",
+    "named": false
+  },
+  {
+    "type": "SENS",
+    "named": false
+  },
+  {
+    "type": "SFFM",
+    "named": false
+  },
+  {
+    "type": "SGN",
+    "named": false
+  },
+  {
+    "type": "SIGN",
+    "named": false
+  },
+  {
+    "type": "SIMULATOR",
+    "named": false
+  },
+  {
+    "type": "SIN",
+    "named": false
+  },
+  {
+    "type": "SINH",
+    "named": false
+  },
+  {
+    "type": "SQRT",
+    "named": false
+  },
+  {
+    "type": "START",
+    "named": false
+  },
+  {
+    "type": "STATISTICS",
+    "named": false
+  },
+  {
+    "type": "STB",
+    "named": false
+  },
+  {
+    "type": "STEP",
+    "named": false
+  },
+  {
+    "type": "STOP",
+    "named": false
+  },
+  {
+    "type": "SUBCKT",
+    "named": false
+  },
+  {
+    "type": "SWEEP",
+    "named": false
+  },
+  {
+    "type": "SWITCH",
+    "named": false
+  },
+  {
+    "type": "TAN",
+    "named": false
+  },
+  {
+    "type": "TANH",
+    "named": false
+  },
+  {
+    "type": "TARG",
+    "named": false
+  },
+  {
+    "type": "TEMP",
+    "named": false
+  },
+  {
+    "type": "TLINE",
+    "named": false
+  },
+  {
+    "type": "TRAN",
+    "named": false
+  },
+  {
+    "type": "TRIG",
+    "named": false
+  },
+  {
+    "type": "VCCS",
+    "named": false
+  },
+  {
+    "type": "VCVS",
+    "named": false
+  },
+  {
+    "type": "VSOURCE",
+    "named": false
+  },
+  {
+    "type": "WHEN",
+    "named": false
+  },
+  {
+    "type": "XF",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "abs",
+    "named": false
+  },
+  {
+    "type": "ac",
+    "named": false
+  },
+  {
+    "type": "acmatch",
+    "named": false
+  },
+  {
+    "type": "acos",
+    "named": false
+  },
+  {
+    "type": "alter",
+    "named": false
+  },
+  {
+    "type": "am",
+    "named": false
+  },
+  {
+    "type": "analysis",
+    "named": false
+  },
+  {
+    "type": "asin",
+    "named": false
+  },
+  {
+    "type": "assert",
+    "named": false
+  },
+  {
+    "type": "atan",
+    "named": false
+  },
+  {
+    "type": "avg",
+    "named": false
+  },
+  {
+    "type": "base",
+    "named": false
+  },
+  {
+    "type": "bipolar",
+    "named": false
+  },
+  {
+    "type": "capacitor",
+    "named": false
+  },
+  {
+    "type": "cccs",
+    "named": false
+  },
+  {
+    "type": "ccvs",
+    "named": false
+  },
+  {
+    "type": "comment",
+    "named": true
+  },
+  {
+    "type": "connect",
+    "named": false
+  },
+  {
+    "type": "control",
+    "named": false
+  },
+  {
+    "type": "cos",
+    "named": false
+  },
+  {
+    "type": "cosh",
+    "named": false
+  },
+  {
+    "type": "cross",
+    "named": false
+  },
+  {
+    "type": "data",
+    "named": false
+  },
+  {
+    "type": "db",
+    "named": false
+  },
+  {
+    "type": "dc",
+    "named": false
+  },
+  {
+    "type": "dcmatch",
+    "named": false
+  },
+  {
+    "type": "dec",
+    "named": false
+  },
+  {
+    "type": "delay",
+    "named": false
+  },
+  {
+    "type": "derivative",
+    "named": false
+  },
+  {
+    "type": "design",
+    "named": false
+  },
+  {
+    "type": "device_instance",
+    "named": true
+  },
+  {
+    "type": "diode",
+    "named": false
+  },
+  {
+    "type": "else",
+    "named": false
+  },
+  {
+    "type": "elseif",
+    "named": false
+  },
+  {
+    "type": "end",
+    "named": false
+  },
+  {
+    "type": "endc",
+    "named": false
+  },
+  {
+    "type": "endif",
+    "named": false
+  },
+  {
+    "type": "ends",
+    "named": false
+  },
+  {
+    "type": "endsection",
+    "named": false
+  },
+  {
+    "type": "exp",
+    "named": false
+  },
+  {
+    "type": "fall",
+    "named": false
+  },
+  {
+    "type": "find",
+    "named": false
+  },
+  {
+    "type": "global",
+    "named": false
+  },
+  {
+    "type": "identifier",
+    "named": true
+  },
+  {
+    "type": "if",
+    "named": false
+  },
+  {
+    "type": "include",
+    "named": false
+  },
+  {
+    "type": "inductor",
+    "named": false
+  },
+  {
+    "type": "info",
+    "named": false
+  },
+  {
+    "type": "inline_comment",
+    "named": true
+  },
+  {
+    "type": "instance",
+    "named": false
+  },
+  {
+    "type": "int",
+    "named": false
+  },
+  {
+    "type": "isource",
+    "named": false
+  },
+  {
+    "type": "jfet",
+    "named": false
+  },
+  {
+    "type": "lib",
+    "named": false
+  },
+  {
+    "type": "lin",
+    "named": false
+  },
+  {
+    "type": "line_continuation",
+    "named": true
+  },
+  {
+    "type": "log",
+    "named": false
+  },
+  {
+    "type": "log10",
+    "named": false
+  },
+  {
+    "type": "max",
+    "named": false
+  },
+  {
+    "type": "min",
+    "named": false
+  },
+  {
+    "type": "model",
+    "named": false
+  },
+  {
+    "type": "mosfet",
+    "named": false
+  },
+  {
+    "type": "noise",
+    "named": false
+  },
+  {
+    "type": "number",
+    "named": true
+  },
+  {
+    "type": "oct",
+    "named": false
+  },
+  {
+    "type": "options",
+    "named": false
+  },
+  {
+    "type": "pac",
+    "named": false
+  },
+  {
+    "type": "param",
+    "named": false
+  },
+  {
+    "type": "parameter",
+    "named": false
+  },
+  {
+    "type": "parameters",
+    "named": false
+  },
+  {
+    "type": "plot",
+    "named": false
+  },
+  {
+    "type": "pnoise",
+    "named": false
+  },
+  {
+    "type": "poi",
+    "named": false
+  },
+  {
+    "type": "pow",
+    "named": false
+  },
+  {
+    "type": "pp",
+    "named": false
+  },
+  {
+    "type": "print",
+    "named": false
+  },
+  {
+    "type": "process",
+    "named": false
+  },
+  {
+    "type": "pss",
+    "named": false
+  },
+  {
+    "type": "pulse",
+    "named": false
+  },
+  {
+    "type": "pwl",
+    "named": false
+  },
+  {
+    "type": "pwr",
+    "named": false
+  },
+  {
+    "type": "resistor",
+    "named": false
+  },
+  {
+    "type": "rise",
+    "named": false
+  },
+  {
+    "type": "rms",
+    "named": false
+  },
+  {
+    "type": "save",
+    "named": false
+  },
+  {
+    "type": "section",
+    "named": false
+  },
+  {
+    "type": "sens",
+    "named": false
+  },
+  {
+    "type": "sffm",
+    "named": false
+  },
+  {
+    "type": "sgn",
+    "named": false
+  },
+  {
+    "type": "sign",
+    "named": false
+  },
+  {
+    "type": "simulator",
+    "named": false
+  },
+  {
+    "type": "sin",
+    "named": false
+  },
+  {
+    "type": "sinh",
+    "named": false
+  },
+  {
+    "type": "sqrt",
+    "named": false
+  },
+  {
+    "type": "start",
+    "named": false
+  },
+  {
+    "type": "statistics",
+    "named": false
+  },
+  {
+    "type": "stb",
+    "named": false
+  },
+  {
+    "type": "step",
+    "named": false
+  },
+  {
+    "type": "stop",
+    "named": false
+  },
+  {
+    "type": "subckt",
+    "named": false
+  },
+  {
+    "type": "sweep",
+    "named": false
+  },
+  {
+    "type": "switch",
+    "named": false
+  },
+  {
+    "type": "tan",
+    "named": false
+  },
+  {
+    "type": "tanh",
+    "named": false
+  },
+  {
+    "type": "targ",
+    "named": false
+  },
+  {
+    "type": "temp",
+    "named": false
+  },
+  {
+    "type": "tline",
+    "named": false
+  },
+  {
+    "type": "tran",
+    "named": false
+  },
+  {
+    "type": "trig",
+    "named": false
+  },
+  {
+    "type": "vccs",
+    "named": false
+  },
+  {
+    "type": "vcvs",
+    "named": false
+  },
+  {
+    "type": "vsource",
+    "named": false
+  },
+  {
+    "type": "when",
+    "named": false
+  },
+  {
+    "type": "xf",
+    "named": false
+  },
+  {
+    "type": "{",
+    "named": false
+  },
+  {
+    "type": "|",
+    "named": false
+  },
+  {
+    "type": "||",
+    "named": false
+  },
+  {
+    "type": "}",
+    "named": false
+  }
+]
